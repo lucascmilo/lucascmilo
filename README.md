@@ -1,6 +1,6 @@
 <div align="center">
   <h1><font color="#F550A2">👋 Hello, I'm <font color="#007FFF">Lucas Camilo</font>!</font></h1>
-  <h3><font color="#FFFFFF">Front-End Developer | UI/UX Enthusiast | Software Engineering Student</font></h3>
+  <h3><font color="#FFFFFF">Junior Front-end Developer | UI/UX</font></h3>
 </div>
 
 <div align="center">
@@ -11,10 +11,11 @@
 
 ## 📌 About Me
 
--   🎓 &nbsp; 7th-semester **Software Engineering** student at the University of Pernambuco (UPE).
--   👨‍💻 &nbsp; **Front-End Developer** with 3 years of experience building engaging user interfaces.
--   🚀 &nbsp; Passionate about **design**, **gaming**, and **artificial intelligence**.
--   🌱 &nbsp; Currently expanding my skill set with **React**, **JavaScript**, and **TypeScript**.
+-   🎓 &nbsp; Software Engineering graduate from the University of Pernambuco (UPE).
+-   👨‍💻 &nbsp; Built the components of the [REPETE research network website](https://repete.ipleiria.pt).
+-   🤟 &nbsp; Developing ContoSinal, a literacy app for deaf people, available on Google Play.
+-   🚀 &nbsp; Undergraduate thesis on inclusive design for students with ASD and ADHD.
+-   🌱 &nbsp; Open to junior and trainee roles: remote, hybrid or on-site.
 
 <br>
 
@@ -33,16 +34,11 @@
   <code><img height="30" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"></code>
   <code><img height="30" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"></code>
   <code><img height="30" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"></code>
-  <code><img height="30" src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"></code>
-  <code><img height="30" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"></code>
-  <code><img height="30" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"></code>
-  <code><img height="30" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"></code>
-  <code><img height="30" src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white"></code>
-  <code><img height="30" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"></code>
   <code><img height="30" src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"></code>
   <code><img height="30" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"></code>
   <code><img height="30" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"></code>
-  <code><img height="30" src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse-ide&logoColor=white"></code>
+  <code><img height="30" src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"></code>
+  <code><img height="30" src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white"></code>
 </p>
 
 </div>
@@ -63,7 +59,7 @@
 ## 🔗 Connect with Me
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/lucas-camilo-50b0652a4" target="_blank">
+  <a href="https://www.linkedin.com/in/lucas-camilo-dev" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=F550A2" alt="LinkedIn" />
   </a>
   
